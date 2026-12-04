@@ -1,5 +1,7 @@
 # RemoteOps Control Plane
 
+> **Lab use only.** I built this to learn how remote administration and reverse-shell handling work, and I run it only in my own home lab. Use it only on systems you own or have written permission to test.
+
 A production-ready Flask control plane for legitimate remote administration via SSH and reverse shell management.
 
 ## Features
